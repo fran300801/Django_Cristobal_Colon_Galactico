@@ -14,15 +14,15 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/usuarios/",
+          "raw": "http://192.168.100.8:8106/api/usuarios/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "usuarios",
@@ -38,19 +38,19 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/usuarios/71",
+          "raw": "http://192.168.100.8:8106/api/usuarios/70",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "usuarios",
-            "71"
+            "70"
           ]
         }
       },
@@ -71,20 +71,19 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/usuarios/crear/",
+          "raw": "http://192.168.100.8:8106/api/usuarios/crear",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "usuarios",
-            "crear",
-            ""
+            "crear"
           ]
         }
       },
@@ -105,21 +104,20 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/usuarios/71/actualizar/",
+          "raw": "http://192.168.100.8:8106/api/usuarios/71/actualizar",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "usuarios",
             "71",
-            "actualizar",
-            ""
+            "actualizar"
           ]
         }
       },
@@ -131,21 +129,20 @@
         "method": "DELETE",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/usuarios/1/eliminar/",
+          "raw": "http://192.168.100.8:8106/api/usuarios/1/eliminar",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "usuarios",
             "1",
-            "eliminar",
-            ""
+            "eliminar"
           ]
         }
       },
@@ -157,21 +154,20 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/misiones/1/tripulantes/",
+          "raw": "http://192.168.100.8:8106/api/misiones/1/tripulantes",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "misiones",
             "1",
-            "tripulantes",
-            ""
+            "tripulantes"
           ]
         }
       },
@@ -192,20 +188,19 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/misiones/crear/",
+          "raw": "http://192.168.100.8:8106/api/misiones/crear",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "misiones",
-            "crear",
-            ""
+            "crear"
           ]
         }
       },
@@ -216,22 +211,30 @@
       "request": {
         "method": "POST",
         "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"resultado\": \"Exitosa\",\r\n    \"exoplanetas\": [\r\n        {\"nombre\": \"Kepler-452b\", \"descripcion\": \"Planeta rocoso en zona habitable\"},\r\n        {\"nombre\": \"Gliese-581d\"}\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/misiones/11/finalizar/",
+          "raw": "http://192.168.100.8:8106/api/misiones/11/finalizar",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "misiones",
             "11",
-            "finalizar",
-            ""
+            "finalizar"
           ]
         }
       },
@@ -243,21 +246,20 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/capitanes/1/exoplanetas/",
+          "raw": "http://192.168.100.8:8106/api/capitanes/2/exoplanetas",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8106",
           "path": [
             "api",
             "capitanes",
-            "1",
-            "exoplanetas",
-            ""
+            "2",
+            "exoplanetas"
           ]
         }
       },
