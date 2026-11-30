@@ -1,7 +1,7 @@
 services:
   django:
     build: .
-    container_name: proyecto-cristobal-color-fran-alberto
+    container_name: proyecto-cristobal-colon-fran-alberto
     restart: unless-stopped
 
     ports:
